@@ -1394,11 +1394,7 @@ SHOW ERRORS;
 /******************** *70* BUSQUEDA DE OBJETOS EN LA BASE DE DATOS   ********************/
 
 -- Validacion de objetos invalidos en la base de datos
-SELECT object_name
-    , object_type
-    , status
-FROM user_objects
-WHERE status = 'INVALID';
+|
 
 -- Buscar dependencias de los objetos para identificar qué objetos se ven afectados por un cambio o eliminación
 
