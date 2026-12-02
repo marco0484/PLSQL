@@ -100,7 +100,7 @@ Sentencias comunes:
 SAVEPOINT
 
 /******************** *1.1* Prefijos para objetos  ********************/
-
+|-----------------------------------------|
 | Tipo de objeto      | Prefijo sugerido  |
 | TABLAS              |       TA          |
 | TABLA TEMPORAL      |       TT          |
@@ -120,7 +120,7 @@ SAVEPOINT
 | SINONIMO            |       SN          |
 | ESQUEMA             |       SC          |
 | DB LINK             |       DL          |
-
+|-----------------------------------------|
 /******************** *1.2* Buenas practicas DB  ********************/
 
 1.Prohibir el uso de SELECT * en consultas, ya que esto puede afectar el rendimiento y la seguridad de la base de datos.
@@ -1295,7 +1295,7 @@ PROCEDURE SPGET(
                     GET_CURSOR OUT SYS_REFCURSOR
                );
 END PADM;
-
+/*************/
 CREATE OR REPLACE PACKAGE BODY PADM
 AS
 CSG_NVALORUNO CONSTANT  NUMBER := 1;    -- Variable constante para indicar ejecución exitosa
